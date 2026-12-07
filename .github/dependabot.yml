@@ -8,6 +8,8 @@ updates:
       github-actions:
         patterns:
           - "*"
+    cooldown:
+      default-days: 7
 
   - package-ecosystem: npm
     directory: /
@@ -17,6 +19,8 @@ updates:
       npm:
         patterns:
           - "*"
+    cooldown:
+      default-days: 7
 
   - package-ecosystem: pip
     directory: /
@@ -26,3 +30,5 @@ updates:
       python:
         patterns:
           - "*"
+    cooldown:
+      default-days: 7
